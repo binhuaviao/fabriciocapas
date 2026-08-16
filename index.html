@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fabrício Capas & Acessórios | Tecnologia, Acessórios e Expansão</title>
+    <meta name="description" content="Há 9 anos no mercado de tecnologia e acessórios para smartphones. 6 lojas, centro de distribuição próprio, marcas exclusivas e atuação no Ceará e Piauí.">
+    
+    <!-- Open Graph / Meta -->
+    <meta property="og:title" content="Fabrício Capas & Acessórios | Uma Empresa Construída Para Crescer">
+    <meta property="og:description" content="Acessórios, tecnologia, experiência e expansão nacional. Conheça nossa estrutura e trajetória.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prosto+One&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            yellow: '#FFC400',
+                            yellowHover: '#E5B000',
+                            green: '#00873D',
+                            greenHover: '#006B30',
+                            dark: '#080808',
+                            card: '#141414',
+                            cardBorder: '#262626',
+                            textMuted: '#9CA3AF'
+                        }
+                    },
+                    fontFamily: {
+                        title: ['"Prosto One"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            background-color: #FFC400;
+            color: #000000;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Prosto One', sans-serif;
+            letter-spacing: -0.02em;
+        }
+
+        /* Glassmorphism & Custom Elements */
+        .glass-nav {
+            background: rgba(255, 196, 0, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .glass-card-yellow {
+            background: rgba(255, 255, 255, 0.75);
+            border: 1px solid rgba(0, 0, 0, 0.12);
+            backdrop-filter: blur(10px);
+        }
+
+        .glass-card-yellow:hover {
+            border-color: rgba(0, 135, 61, 0.5);
+            box-shadow: 0 10px 30px -10px rgba(0, 135, 61, 0.2);
+        }
+
+        .glass-card {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.8) 0%, rgba(15, 15, 15, 0.9) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(255, 196, 0, 0.4);
+            box-shadow: 0 10px 30px -10px rgba(255, 196, 0, 0.15);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #080808;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #262626;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00873D;
+        }
+
+        /* Pulsing Dot */
+        .pulse-green {
+            box-shadow: 0 0 0 0 rgba(0, 135, 61, 0.7);
+            animation: pulse-green-anim 2s infinite;
+        }
+
+        @keyframes pulse-green-anim {
+            0% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(0, 135, 61, 0.7);
+            }
+            70% {
+                transform: scale(1);
+                box-shadow: 0 0 0 12px rgba(0, 135, 61, 0);
+            }
+            100% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(0, 135, 61, 0);
+            }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-green selection:text-white">
+
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo -->
+                <a href="#hero" class="flex items-center group">
+                    <img src="https://i.ibb.co/WWZHNqGF/logo.webp" alt="Fabrício Capas & Acessórios" class="h-10 sm:h-12 w-auto object-contain transition-transform group-hover:scale-105" />
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#hero" class="text-xs uppercase tracking-widest font-extrabold text-black hover:text-brand-green transition-colors">Início</a>
+                    <a href="#historia" class="text-xs uppercase tracking-widest font-extrabold text-black hover:text-brand-green transition-colors">História</a>
+                    <a href="#essencia" class="text-xs uppercase tracking-widest font-extrabold text-black hover:text-brand-green transition-colors">Essência</a>
+                    <a href="#numeros" class="text-xs uppercase tracking-widest font-extrabold text-black hover:text-brand-green transition-colors">Números</a>
+                    <a href="#estrutura" class="text-xs uppercase tracking-widest font-extrabold text-black hover:text-brand-green transition-colors">Estrutura</a>
+                    <a href="#lojas" class="text-xs uppercase tracking-widest font-extrabold text-black hover:text-brand-green transition-colors">Lojas</a>
+                    <a href="#diferenciais" class="text-xs uppercase tracking-widest font-extrabold text-black hover:text-brand-green transition-colors">Diferenciais</a>
+                    <a href="#futuro" class="text-xs uppercase tracking-widest font-extrabold text-black hover:text-brand-green transition-colors">Futuro</a>
+                </nav>
+
+                <!-- Desktop CTA -->
+                <div class="hidden lg:flex items-center">
+                    <a href="#contato" class="bg-brand-green hover:bg-brand-greenHover text-white font-extrabold text-xs tracking-wider uppercase px-6 py-3 rounded-full transition-all hover:scale-105 shadow-md flex items-center gap-2">
+                        Fale Conosco <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="md:hidden text-black hover:text-brand-green focus:outline-none p-2">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Drawer (Centralizado no Mobile) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-yellow/95 border-b border-black/10 backdrop-blur-xl px-6 py-6 transition-all duration-300 text-center">
+            <div class="flex flex-col items-center gap-4">
+                <a href="#hero" class="w-full text-sm uppercase tracking-widest font-bold text-black hover:text-brand-green py-2 border-b border-black/10 text-center">Início</a>
+                <a href="#historia" class="w-full text-sm uppercase tracking-widest font-bold text-black hover:text-brand-green py-2 border-b border-black/10 text-center">História</a>
+                <a href="#essencia" class="w-full text-sm uppercase tracking-widest font-bold text-black hover:text-brand-green py-2 border-b border-black/10 text-center">Essência</a>
+                <a href="#numeros" class="w-full text-sm uppercase tracking-widest font-bold text-black hover:text-brand-green py-2 border-b border-black/10 text-center">Números</a>
+                <a href="#estrutura" class="w-full text-sm uppercase tracking-widest font-bold text-black hover:text-brand-green py-2 border-b border-black/10 text-center">Estrutura</a>
+                <a href="#lojas" class="w-full text-sm uppercase tracking-widest font-bold text-black hover:text-brand-green py-2 border-b border-black/10 text-center">Lojas</a>
+                <a href="#diferenciais" class="w-full text-sm uppercase tracking-widest font-bold text-black hover:text-brand-green py-2 border-b border-black/10 text-center">Diferenciais</a>
+                <a href="#futuro" class="w-full text-sm uppercase tracking-widest font-bold text-black hover:text-brand-green py-2 border-b border-black/10 text-center">Futuro</a>
+                <a href="#contato" class="mt-2 w-full bg-brand-green text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-full text-center">Fale Conosco</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="relative min-h-screen pt-28 pb-16 flex items-center justify-center overflow-hidden bg-brand-yellow text-black border-b border-black/10">
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 xl:gap-20 items-center">
+                
+                <!-- Left Content (Centralizado no mobile, alinhado à esquerda no desktop) -->
+                <div class="lg:col-span-6 text-center lg:text-left space-y-6 flex flex-col items-center lg:items-start">
+                    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black uppercase tracking-tight leading-none text-black">
+                        MUITO ALÉM DE <br>
+                        <span class="text-brand-green">UMA LOJA.</span>
+                    </h1>
+
+                    <!-- Mobile Image (Exibida logo abaixo do título no Mobile) -->
+                    <div class="lg:hidden w-full max-w-sm mx-auto my-2 py-2">
+                        <img src="https://i.ibb.co/YF5HbFBj/Chat-GPT-Image-16-de-ago-de-2026-11-11-32.webp" alt="Ecossistema Tecnológico - Fabrício Capas" class="w-full h-auto object-contain drop-shadow-2xl mx-auto" />
+                    </div>
+
+                    <p class="text-xl sm:text-2xl font-bold text-black tracking-wide">
+                        Acessórios, tecnologia, experiência e expansão.
+                    </p>
+
+                    <p class="text-base text-gray-900 max-w-xl leading-relaxed border-t-2 sm:border-t-0 sm:border-l-4 border-brand-green pt-3 sm:pt-0 sm:pl-4 font-medium text-center lg:text-left mx-auto lg:mx-0">
+                        Uma empresa construída para crescer. Atuação consolidada no Ceará e Piauí com centro de distribuição próprio, marcas exclusivas e foco em expansão nacional.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 w-full sm:w-auto">
+                        <a href="#historia" class="w-full sm:w-auto bg-brand-green hover:bg-brand-greenHover text-white font-extrabold text-sm tracking-wider uppercase px-8 py-4 rounded-xl transition-all duration-300 hover:scale-105 text-center shadow-lg shadow-brand-green/30 flex items-center justify-center gap-3">
+                            <span>Conheça a Fabrício Capas</span>
+                            <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                        <a href="#historia" class="w-full sm:w-auto bg-transparent hover:bg-black/10 border-2 border-black text-black font-extrabold text-sm tracking-wider uppercase px-8 py-4 rounded-xl transition-all text-center flex items-center justify-center gap-2">
+                            <span>Conheça Nossa História</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Visual Composition (Exibida na coluna lateral no Desktop) -->
+                <div class="hidden lg:flex lg:col-span-6 relative items-center justify-end lg:pl-8">
+                    <div class="relative w-full max-w-md lg:max-w-2xl xl:max-w-3xl mx-auto lg:mr-0 flex items-center justify-center lg:scale-115 xl:scale-125 lg:translate-x-8 xl:translate-x-12 transition-transform duration-500">
+                        <img src="https://i.ibb.co/YF5HbFBj/Chat-GPT-Image-16-de-ago-de-2026-11-11-32.webp" alt="Ecossistema Tecnológico - Fabrício Capas" class="w-full h-auto object-contain drop-shadow-2xl" />
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="historia" class="py-24 bg-brand-dark text-white border-t border-gray-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-yellow">Trajetória Consolidação</span>
+                <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight mt-2 text-white">
+                    UMA HISTÓRIA CONSTRUÍDA <span class="text-brand-yellow">PARA CRESCER</span>
+                </h2>
+                <p class="text-gray-400 text-sm sm:text-base mt-4 leading-relaxed">
+                    "Desde 2017, a Fabrício Capas construiu uma trajetória sólida, através de dedicação, inovação e proximidade com o cliente. Ao longo do tempo, a marca consolidou sua presença regional, tornando-se referência no segmento de acessórios para celulares e produtos tecnológicos."
+                </p>
+            </div>
+
+            <!-- Horizontal / Vertical Interactive Timeline -->
+            <div class="relative mt-12">
+                <!-- Desktop Yellow Central Line -->
+                <div class="hidden lg:block absolute top-1/2 left-0 w-full h-1 bg-gray-800 -translate-y-1/2 z-0">
+                    <div class="h-full bg-brand-yellow w-full rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative z-10">
+                    
+                    <!-- Timeline Card 1 -->
+                    <div class="glass-card rounded-2xl p-6 text-center lg:text-left flex flex-col items-center lg:items-start relative group hover:-translate-y-2 transition-all duration-300">
+                        <div class="min-w-12 h-12 px-3.5 bg-brand-yellow text-black font-black text-sm rounded-xl inline-flex items-center justify-center mb-6 shadow-lg shadow-brand-yellow/20">
+                            2017
+                        </div>
+                        <h3 class="text-lg font-extrabold uppercase tracking-wider text-white mb-2">PRIMEIRA LOJA</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            Início da trajetória com foco na venda de capinhas e acessórios para smartphones, fincando as raízes da empresa no varejo.
+                        </p>
+                        <div class="mt-4 pt-4 border-t border-gray-800 flex items-center justify-center lg:justify-start gap-2 text-[10px] uppercase font-bold text-brand-yellow w-full">
+                            <i class="fa-solid fa-store"></i> Origem da Marca
+                        </div>
+                    </div>
+
+                    <!-- Timeline Card 2 -->
+                    <div class="glass-card rounded-2xl p-6 text-center lg:text-left flex flex-col items-center lg:items-start relative group hover:-translate-y-2 transition-all duration-300">
+                        <div class="min-w-12 h-12 px-3.5 bg-brand-yellow text-black font-black text-sm rounded-xl inline-flex items-center justify-center mb-6 shadow-lg shadow-brand-yellow/20">
+                            2019
+                        </div>
+                        <h3 class="text-lg font-extrabold uppercase tracking-wider text-white mb-2">CONSOLIDAÇÃO & ATACADO</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            Fortalecimento das operações físicas, ampliação da gama de eletrônicos e início de vendas em escala para a região.
+                        </p>
+                        <div class="mt-4 pt-4 border-t border-gray-800 flex items-center justify-center lg:justify-start gap-2 text-[10px] uppercase font-bold text-brand-yellow w-full">
+                            <i class="fa-solid fa-chart-line"></i> Expansão Comercial
+                        </div>
+                    </div>
+
+                    <!-- Timeline Card 3 -->
+                    <div class="glass-card rounded-2xl p-6 text-center lg:text-left flex flex-col items-center lg:items-start relative group hover:-translate-y-2 transition-all duration-300">
+                        <div class="min-w-12 h-12 px-3.5 bg-brand-yellow text-black font-black text-sm rounded-xl inline-flex items-center justify-center mb-6 shadow-lg shadow-brand-yellow/20">
+                            2021
+                        </div>
+                        <h3 class="text-lg font-extrabold uppercase tracking-wider text-white mb-2">CD & EXPANSÃO</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            Estruturação do Centro de Distribuição próprio, potencializando a logística para abastecer lojas no Ceará e Piauí.
+                        </p>
+                        <div class="mt-4 pt-4 border-t border-gray-800 flex items-center justify-center lg:justify-start gap-2 text-[10px] uppercase font-bold text-brand-yellow w-full">
+                            <i class="fa-solid fa-warehouse"></i> Centro de Distribuição
+                        </div>
+                    </div>
+
+                    <!-- Timeline Card 4 -->
+                    <div class="glass-card rounded-2xl p-6 text-center lg:text-left flex flex-col items-center lg:items-start relative group hover:-translate-y-2 transition-all duration-300 border-brand-yellow/40">
+                        <div class="min-w-12 h-12 px-3.5 bg-gradient-to-r from-brand-yellow to-yellow-500 text-black font-black text-sm rounded-xl inline-flex items-center justify-center mb-6 shadow-lg shadow-brand-yellow/30">
+                            2026+
+                        </div>
+                        <h3 class="text-lg font-extrabold uppercase tracking-wider text-white mb-2">MARCAS & PLANO NACIONAL</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            Desenvolvimento de marcas próprias exclusivas e planejamento para consolidar a presença em nível nacional.
+                        </p>
+                        <div class="mt-4 pt-4 border-t border-gray-800 flex items-center justify-center lg:justify-start gap-2 text-[10px] uppercase font-bold text-brand-yellow w-full">
+                            <i class="fa-solid fa-earth-americas"></i> Expansão Nacional
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="essencia" class="py-24 bg-brand-yellow text-black relative border-t border-black/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Diretrizes Institucionais</span>
+                <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight mt-2 text-black">
+                    NOSSA <span class="text-brand-green">ESSÊNCIA</span>
+                </h2>
+                <p class="text-gray-900 font-medium text-sm mt-3">Princípios fundamentais que direcionam nosso crescimento diário.</p>
+            </div>
+
+            <!-- Big Pillars: Missão, Visão, Presença -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- Missão -->
+                <div class="glass-card-yellow rounded-3xl p-8 hover:border-brand-green transition-all duration-300 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 bg-brand-green/10 border border-brand-green/30 rounded-2xl flex items-center justify-center text-brand-green mb-6 text-2xl">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-xs font-extrabold uppercase tracking-widest text-brand-green mb-2">01. MISSÃO</h3>
+                    <p class="text-xl font-extrabold text-black leading-snug">
+                        "Atender as necessidades dos clientes com inovação e simpatia."
+                    </p>
+                </div>
+
+                <!-- Visão -->
+                <div class="glass-card-yellow rounded-3xl p-8 hover:border-brand-green transition-all duration-300 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 bg-brand-green/10 border border-brand-green/30 rounded-2xl flex items-center justify-center text-brand-green mb-6 text-2xl">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="text-xs font-extrabold uppercase tracking-widest text-brand-green mb-2">02. VISÃO</h3>
+                    <p class="text-xl font-extrabold text-black leading-snug">
+                        "Ser reconhecida como empresa parceira e apaixonada pelo que faz."
+                    </p>
+                </div>
+
+                <!-- Presença -->
+                <div class="glass-card-yellow rounded-3xl p-8 hover:border-brand-green transition-all duration-300 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 bg-brand-green/10 border border-brand-green/30 rounded-2xl flex items-center justify-center text-brand-green mb-6 text-2xl">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h3 class="text-xs font-extrabold uppercase tracking-widest text-brand-green mb-2">03. PRESENÇA</h3>
+                    <p class="text-xl font-extrabold text-black leading-snug">
+                        "Estar presente nas principais cidades do Ceará, Piauí e Maranhão com lojas de varejo."
+                    </p>
+                </div>
+            </div>
+
+            <!-- Valores Grid -->
+            <div class="glass-card-yellow rounded-3xl p-8 sm:p-12 border border-black/10">
+                <h3 class="text-xs font-extrabold uppercase tracking-widest text-brand-green text-center mb-8">NOSSOS VALORES FUNDAMENTAIS</h3>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
+                    <div class="flex flex-col items-center text-center p-4 rounded-2xl bg-white/60 border border-black/10 hover:border-brand-green transition-all">
+                        <div class="text-brand-green text-xl mb-2"><i class="fa-solid fa-hands-praying"></i></div>
+                        <span class="text-xs font-bold text-black uppercase tracking-wider">Acreditar em Deus</span>
+                    </div>
+
+                    <div class="flex flex-col items-center text-center p-4 rounded-2xl bg-white/60 border border-black/10 hover:border-brand-green transition-all">
+                        <div class="text-brand-green text-xl mb-2"><i class="fa-solid fa-handshake font-bold"></i></div>
+                        <span class="text-xs font-bold text-black uppercase tracking-wider">Comprometimento</span>
+                    </div>
+
+                    <div class="flex flex-col items-center text-center p-4 rounded-2xl bg-white/60 border border-black/10 hover:border-brand-green transition-all">
+                        <div class="text-brand-green text-xl mb-2"><i class="fa-solid fa-heart"></i></div>
+                        <span class="text-xs font-bold text-black uppercase tracking-wider">Gratidão</span>
+                    </div>
+
+                    <div class="flex flex-col items-center text-center p-4 rounded-2xl bg-white/60 border border-black/10 hover:border-brand-green transition-all">
+                        <div class="text-brand-green text-xl mb-2"><i class="fa-solid fa-chart-line"></i></div>
+                        <span class="text-xs font-bold text-black uppercase tracking-wider">Lucratividade</span>
+                    </div>
+
+                    <div class="flex flex-col items-center text-center p-4 rounded-2xl bg-white/60 border border-black/10 hover:border-brand-green transition-all">
+                        <div class="text-brand-green text-xl mb-2"><i class="fa-solid fa-scale-balanced"></i></div>
+                        <span class="text-xs font-bold text-black uppercase tracking-wider">Ética & Transparência</span>
+                    </div>
+
+                    <div class="flex flex-col items-center text-center p-4 rounded-2xl bg-white/60 border border-black/10 hover:border-brand-green transition-all">
+                        <div class="text-brand-green text-xl mb-2"><i class="fa-solid fa-arrow-up-right-dots"></i></div>
+                        <span class="text-xs font-bold text-black uppercase tracking-wider">Crescer & Contribuir</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="numeros" class="py-24 bg-gradient-to-b from-black via-brand-dark to-black text-white border-y border-gray-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-yellow">Escala e Performance</span>
+                <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight mt-2 text-white">
+                    A EMPRESA EM <span class="text-brand-yellow">NÚMEROS</span>
+                </h2>
+                <p class="text-gray-400 text-sm mt-3">Indicadores reais que atestam a sólida capacidade operacional da Fabrício Capas.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Stat Card 1 -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-8 text-center hover:border-brand-yellow transition-all duration-300 group flex flex-col items-center justify-center">
+                    <p class="text-5xl lg:text-6xl font-black text-brand-yellow mb-2 tracking-tight group-hover:scale-105 transition-transform">
+                        <span class="counter" data-target="9">0</span>+
+                    </p>
+                    <p class="text-xs uppercase font-extrabold text-white tracking-widest mb-1">Anos de Mercado</p>
+                    <p class="text-[11px] text-gray-500">Trajetória sólida e contínua</p>
+                </div>
+
+                <!-- Stat Card 2 -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-8 text-center hover:border-brand-yellow transition-all duration-300 group flex flex-col items-center justify-center">
+                    <p class="text-5xl lg:text-6xl font-black text-white mb-2 tracking-tight group-hover:scale-105 transition-transform">
+                        +<span class="counter" data-target="80">0</span>
+                    </p>
+                    <p class="text-xs uppercase font-extrabold text-brand-yellow tracking-widest mb-1">Colaboradores</p>
+                    <p class="text-[11px] text-gray-500">Time direto engajado</p>
+                </div>
+
+                <!-- Stat Card 3 -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-8 text-center hover:border-brand-yellow transition-all duration-300 group flex flex-col items-center justify-center">
+                    <p class="text-5xl lg:text-6xl font-black text-brand-yellow mb-2 tracking-tight group-hover:scale-105 transition-transform">
+                        <span class="counter" data-target="6">0</span>
+                    </p>
+                    <p class="text-xs uppercase font-extrabold text-white tracking-widest mb-1">Lojas Físicas</p>
+                    <p class="text-[11px] text-gray-500">Operações ativas na região</p>
+                </div>
+
+                <!-- Stat Card 4 -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-8 text-center hover:border-brand-yellow transition-all duration-300 group flex flex-col items-center justify-center">
+                    <p class="text-5xl lg:text-6xl font-black text-white mb-2 tracking-tight group-hover:scale-105 transition-transform">
+                        <span class="counter" data-target="35">0</span>
+                    </p>
+                    <p class="text-xs uppercase font-extrabold text-brand-yellow tracking-widest mb-1">Cidades Atendidas</p>
+                    <p class="text-[11px] text-gray-500">Presença regional expansiva</p>
+                </div>
+
+                <!-- Stat Card 5 -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-8 text-center hover:border-brand-yellow transition-all duration-300 group flex flex-col items-center justify-center">
+                    <p class="text-4xl lg:text-5xl font-black text-brand-yellow mb-2 tracking-tight group-hover:scale-105 transition-transform">
+                        +<span class="counter" data-target="10000">0</span>
+                    </p>
+                    <p class="text-xs uppercase font-extrabold text-white tracking-widest mb-1">Produtos Vendidos / Mês</p>
+                    <p class="text-[11px] text-gray-500">Volume recorrente de vendas</p>
+                </div>
+
+                <!-- Stat Card 6 -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-8 text-center hover:border-brand-yellow transition-all duration-300 group flex flex-col items-center justify-center">
+                    <p class="text-4xl lg:text-5xl font-black text-white mb-2 tracking-tight group-hover:scale-105 transition-transform">
+                        +<span class="counter" data-target="4000">0</span>
+                    </p>
+                    <p class="text-xs uppercase font-extrabold text-brand-yellow tracking-widest mb-1">Pedidos Processados / Mês</p>
+                    <p class="text-[11px] text-gray-500">Gestão com agilidade e precisão</p>
+                </div>
+
+                <!-- Stat Card 7 -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-8 text-center hover:border-brand-yellow transition-all duration-300 group flex flex-col items-center justify-center">
+                    <p class="text-4xl lg:text-5xl font-black text-brand-yellow mb-2 tracking-tight group-hover:scale-105 transition-transform">
+                        +<span class="counter" data-target="3000">0</span>
+                    </p>
+                    <p class="text-xs uppercase font-extrabold text-white tracking-widest mb-1">Clientes Atendidos / Mês</p>
+                    <p class="text-[11px] text-gray-500">Atendimento humanizado</p>
+                </div>
+
+                <!-- Stat Card 8 -->
+                <div class="bg-brand-yellow text-black rounded-3xl p-8 text-center flex flex-col items-center justify-center shadow-xl shadow-brand-yellow/10">
+                    <i class="fa-solid fa-boxes-packing text-4xl mb-3"></i>
+                    <p class="text-lg font-black uppercase tracking-wider leading-tight">Centro de Distribuição Próprio</p>
+                    <p class="text-xs font-semibold opacity-80 mt-1">Garantindo eficiência logística e controle de estoque</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="estrutura" class="py-24 bg-brand-yellow text-black relative border-t border-black/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Title & Text (Centralizado no Mobile) -->
+                <div class="lg:col-span-5 space-y-6 text-center lg:text-left flex flex-col items-center lg:items-start">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Capacidade Operacional</span>
+                    <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight text-black">
+                        ESTRUTURA PARA <br>
+                        <span class="text-brand-green">CRESCER</span>
+                    </h2>
+                    <p class="text-gray-900 font-medium text-sm leading-relaxed">
+                        A Fabrício Capas possui uma infraestrutura completa e moderna projetada para suportar alta demanda, com centro de distribuição próprio e lojas padronizadas de alto padrão.
+                    </p>
+
+                    <div class="space-y-4 pt-2 w-full">
+                        <div class="flex flex-col sm:flex-row items-center text-center sm:text-left gap-4 p-4 rounded-2xl bg-white/70 border border-black/10">
+                            <div class="w-10 h-10 rounded-xl bg-brand-green/10 flex items-center justify-center text-brand-green font-bold text-lg shrink-0">
+                                <i class="fa-solid fa-store"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-black uppercase">Lojas Modernas</h4>
+                                <p class="text-xs text-gray-800 font-medium">Ambientes projetados para excelente experiência de atendimento.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-center text-center sm:text-left gap-4 p-4 rounded-2xl bg-white/70 border border-black/10">
+                            <div class="w-10 h-10 rounded-xl bg-brand-green/10 flex items-center justify-center text-brand-green font-bold text-lg shrink-0">
+                                <i class="fa-solid fa-boxes-stacked"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-black uppercase">Estoque Robusto</h4>
+                                <p class="text-xs text-gray-800 font-medium">Variedade com mix completo e curadoria especializada.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-center text-center sm:text-left gap-4 p-4 rounded-2xl bg-white/70 border border-black/10">
+                            <div class="w-10 h-10 rounded-xl bg-brand-green/10 flex items-center justify-center text-brand-green font-bold text-lg shrink-0">
+                                <i class="fa-solid fa-users-gear"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-black uppercase">Equipe Treinada</h4>
+                                <p class="text-xs text-gray-800 font-medium">Atendimento consultivo, capacitado e personalizado.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-center text-center sm:text-left gap-4 p-4 rounded-2xl bg-white/70 border border-black/10">
+                            <div class="w-10 h-10 rounded-xl bg-brand-green/10 flex items-center justify-center text-brand-green font-bold text-lg shrink-0">
+                                <i class="fa-solid fa-truck-ramp-box"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-black uppercase">Logística Ágil</h4>
+                                <p class="text-xs text-gray-800 font-medium">Centro de distribuição rápido e seguro para pronta entrega.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Visual Box -->
+                <div class="lg:col-span-7">
+                    <div class="glass-card-yellow rounded-3xl p-8 border border-black/10 space-y-6">
+                        <div class="flex flex-col sm:flex-row justify-between items-center text-center sm:text-left gap-2 border-b border-black/10 pb-4">
+                            <h3 class="text-lg font-black uppercase text-black tracking-wider flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-layer-group text-brand-green"></i>
+                                Arquitetura Operacional
+                            </h3>
+                            <span class="text-xs font-mono font-bold text-white bg-brand-green px-3 py-1 rounded-full">
+                                6 LOJAS + CD PRÓPRIO
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="p-6 rounded-2xl bg-white/80 border border-black/10 space-y-2 flex flex-col items-center text-center sm:items-start sm:text-left">
+                                <i class="fa-solid fa-warehouse text-3xl text-brand-green mb-2"></i>
+                                <h4 class="text-base font-extrabold text-black uppercase">Centro de Distribuição</h4>
+                                <p class="text-xs text-gray-800 font-medium">Gestão centralizada do fluxo de mercadorias, controle de qualidade rigoroso e abastecimento contínuo das unidades de varejo.</p>
+                            </div>
+
+                            <div class="p-6 rounded-2xl bg-white/80 border border-black/10 space-y-2 flex flex-col items-center text-center sm:items-start sm:text-left">
+                                <i class="fa-solid fa-shop text-3xl text-brand-green mb-2"></i>
+                                <h4 class="text-base font-extrabold text-black uppercase">Unidades de Varejo</h4>
+                                <p class="text-xs text-gray-800 font-medium">Lojas com layout padronizado, localização estratégica em shopping e centros comerciais de grandes cidades do Nordeste.</p>
+                            </div>
+                        </div>
+
+                        <!-- Banner highlight inside card -->
+                        <div class="p-6 rounded-2xl bg-brand-green/10 border border-brand-green/30 flex flex-col sm:flex-row items-center text-center sm:text-left justify-between gap-4">
+                            <div>
+                                <p class="text-xs font-extrabold uppercase text-brand-green tracking-widest">Excelência em Atendimento</p>
+                                <p class="text-sm font-bold text-black mt-1">Foco total em superação das expectativas do cliente final e parceiros comerciais.</p>
+                            </div>
+                            <i class="fa-solid fa-circle-check text-2xl text-brand-green shrink-0"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="lojas" class="py-24 bg-black text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-yellow">Rede Física de Lojas</span>
+                <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight mt-2 text-white">
+                    PRESENÇA REGIONAL. <br><span class="text-brand-yellow">VISÃO NACIONAL.</span>
+                </h2>
+                <p class="text-gray-400 text-sm mt-3">
+                    "Nossa presença no Nordeste é sólida e em expansão. Atuamos em Sobral, Fortaleza, Frecheirinha e Teresina, com operações físicas e logística estruturada para atender cada região."
+                </p>
+            </div>
+
+            <!-- Store Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- SOBRAL 1 -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-6 hover:border-brand-yellow transition-all text-center flex flex-col items-center">
+                    <div class="flex justify-between items-center w-full mb-4">
+                        <span class="text-xs font-extrabold text-black bg-brand-yellow px-3 py-1 rounded-full uppercase">SOBRAL - CE</span>
+                        <i class="fa-solid fa-location-dot text-brand-yellow"></i>
+                    </div>
+                    <h3 class="text-base font-extrabold text-white uppercase mb-2">LOJA PRA VOCÊ 1</h3>
+                    <p class="text-xs text-gray-400 font-mono">
+                        R. Cel. José Sabóia, 338 - Centro, Sobral - CE, 62011-040
+                    </p>
+                </div>
+
+                <!-- SOBRAL 2 -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-6 hover:border-brand-yellow transition-all text-center flex flex-col items-center">
+                    <div class="flex justify-between items-center w-full mb-4">
+                        <span class="text-xs font-extrabold text-black bg-brand-yellow px-3 py-1 rounded-full uppercase">SOBRAL - CE</span>
+                        <i class="fa-solid fa-location-dot text-brand-yellow"></i>
+                    </div>
+                    <h3 class="text-base font-extrabold text-white uppercase mb-2">LOJA PRA VOCÊ 2</h3>
+                    <p class="text-xs text-gray-400 font-mono">
+                        Sobral Shopping - Centro, Sobral - CE, 62011-040
+                    </p>
+                </div>
+
+                <!-- SOBRAL 3 -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-6 hover:border-brand-yellow transition-all text-center flex flex-col items-center">
+                    <div class="flex justify-between items-center w-full mb-4">
+                        <span class="text-xs font-extrabold text-black bg-brand-yellow px-3 py-1 rounded-full uppercase">SOBRAL - CE</span>
+                        <i class="fa-solid fa-location-dot text-brand-yellow"></i>
+                    </div>
+                    <h3 class="text-base font-extrabold text-white uppercase mb-2">LOJA FABRICIO CAPAS E ACESSÓRIOS</h3>
+                    <p class="text-xs text-gray-400 font-mono">
+                        R. Viriato de Medeiros, 790 - Centro, Sobral - CE, 62011-060
+                    </p>
+                </div>
+
+                <!-- FRECHEIRINHA -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-6 hover:border-brand-yellow transition-all text-center flex flex-col items-center">
+                    <div class="flex justify-between items-center w-full mb-4">
+                        <span class="text-xs font-extrabold text-black bg-brand-yellow px-3 py-1 rounded-full uppercase">FRECHEIRINHA - CE</span>
+                        <i class="fa-solid fa-location-dot text-brand-yellow"></i>
+                    </div>
+                    <h3 class="text-base font-extrabold text-white uppercase mb-2">LOJA PRA VOCÊ 4</h3>
+                    <p class="text-xs text-gray-400 font-mono">
+                        R. Noberto Rodrigues - Centro, Frecheirinha - 62340-000
+                    </p>
+                </div>
+
+                <!-- FORTALEZA -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-6 hover:border-brand-yellow transition-all text-center flex flex-col items-center">
+                    <div class="flex justify-between items-center w-full mb-4">
+                        <span class="text-xs font-extrabold text-black bg-brand-yellow px-3 py-1 rounded-full uppercase">FORTALEZA - CE</span>
+                        <i class="fa-solid fa-location-dot text-brand-yellow"></i>
+                    </div>
+                    <h3 class="text-base font-extrabold text-white uppercase mb-2">LOJA PRA VOCÊ 3</h3>
+                    <p class="text-xs text-gray-400 font-mono">
+                        Av. Alberto Craveiro, 2000 - Pátio Castelão, Fortaleza - CE, 60861-212
+                    </p>
+                </div>
+
+                <!-- TERESINA -->
+                <div class="bg-brand-card border border-gray-800 rounded-3xl p-6 hover:border-brand-yellow transition-all text-center flex flex-col items-center">
+                    <div class="flex justify-between items-center w-full mb-4">
+                        <span class="text-xs font-extrabold text-black bg-brand-yellow px-3 py-1 rounded-full uppercase">TERESINA - PI</span>
+                        <i class="fa-solid fa-location-dot text-brand-yellow"></i>
+                    </div>
+                    <h3 class="text-base font-extrabold text-white uppercase mb-2">LOJA FABRICIO CAPAS E ACESSÓRIOS</h3>
+                    <p class="text-xs text-gray-400 font-mono">
+                        R. Noberto Rodrigues - Centro, Frecheirinha - 62340-000
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Stylized Map Notice -->
+            <div class="mt-12 p-8 rounded-3xl bg-brand-card border border-gray-800 text-center flex flex-col sm:flex-row items-center justify-between gap-6">
+                <div class="text-center sm:text-left space-y-1">
+                    <h4 class="text-lg font-black uppercase text-white">Preparados para levar a marca a novos estados</h4>
+                    <p class="text-xs text-gray-400">Consolidando uma presença nacional com a mesma excelência operacional.</p>
+                </div>
+                <a href="#contato" class="bg-brand-yellow hover:bg-brand-yellowHover text-black font-extrabold text-xs uppercase tracking-wider px-6 py-3 rounded-full whitespace-nowrap">
+                    Seja Nosso Parceiro
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="mercado" class="py-24 bg-brand-yellow text-black border-t border-black/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6 text-center lg:text-left flex flex-col items-center lg:items-start">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Segmento em Alta</span>
+                    <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight text-black">
+                        UM MERCADO QUE CRESCE. <br>
+                        <span class="text-brand-green">UMA EMPRESA QUE CRESCE JUNTO.</span>
+                    </h2>
+                    <p class="text-gray-900 font-medium text-sm leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        "O setor de acessórios e tecnologia cresce ano após ano. A Fabrício Capas cresce junto." O mercado brasileiro de acessórios para smartphones movimenta bilhões por ano e a empresa se posiciona como referência nessa expansão.
+                    </p>
+
+                    <!-- Category Bar Visualizer -->
+                    <div class="space-y-4 pt-4 w-full">
+                        <div>
+                            <div class="flex justify-between text-xs font-extrabold uppercase mb-1">
+                                <span class="text-black">Acessórios</span>
+                                <span class="text-brand-green">85%</span>
+                            </div>
+                            <div class="w-full h-3 bg-black/10 rounded-full overflow-hidden">
+                                <div class="h-full bg-brand-green rounded-full w-[85%]"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-extrabold uppercase mb-1">
+                                <span class="text-black">Eletrônicos</span>
+                                <span class="text-brand-green">70%</span>
+                            </div>
+                            <div class="w-full h-3 bg-black/10 rounded-full overflow-hidden">
+                                <div class="h-full bg-brand-green rounded-full w-[70%]"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-extrabold uppercase mb-1">
+                                <span class="text-black">Presentes</span>
+                                <span class="text-brand-green">55%</span>
+                            </div>
+                            <div class="w-full h-3 bg-black/10 rounded-full overflow-hidden">
+                                <div class="h-full bg-brand-green rounded-full w-[55%]"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-extrabold uppercase mb-1">
+                                <span class="text-black">Tecnologia</span>
+                                <span class="text-brand-green">90%</span>
+                            </div>
+                            <div class="w-full h-3 bg-black/10 rounded-full overflow-hidden">
+                                <div class="h-full bg-brand-green rounded-full w-[90%]"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6">
+                    <div class="glass-card-yellow rounded-3xl p-8 border border-black/10 space-y-6 text-center lg:text-left flex flex-col items-center lg:items-start">
+                        <h3 class="text-xl font-extrabold uppercase text-black tracking-wider border-b border-black/10 pb-4 w-full">
+                            Posicionamento Estratégico
+                        </h3>
+                        
+                        <p class="text-xs text-gray-800 font-medium leading-relaxed">
+                            A constante atualização dos smartphones exige novos acessórios, películas, protetores e carregadores rápidos diariamente. A Fabrício Capas responde a esse ritmo com novidades semanais e logística acelerada.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 w-full">
+                            <div class="bg-white/80 p-4 rounded-2xl border border-black/10 text-center flex flex-col items-center">
+                                <i class="fa-solid fa-mobile text-brand-green text-2xl mb-2"></i>
+                                <h4 class="text-xs font-extrabold text-black uppercase">Sempre Atualizado</h4>
+                                <p class="text-[10px] text-gray-700 font-medium">Acompanhamento do lançamento dos grandes fabricantes.</p>
+                            </div>
+
+                            <div class="bg-white/80 p-4 rounded-2xl border border-black/10 text-center flex flex-col items-center">
+                                <i class="fa-solid fa-arrow-up-wide-short text-brand-green text-2xl mb-2"></i>
+                                <h4 class="text-xs font-extrabold text-black uppercase">Escalabilidade</h4>
+                                <p class="text-[10px] text-gray-700 font-medium">Modelo pronto para franquia e novas filiais.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="marcas" class="py-24 bg-black text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-yellow">Produtos Exclusivos</span>
+                <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight mt-2 text-white">
+                    MARCAS PRÓPRIAS. <br><span class="text-brand-yellow">NOVAS POSSIBILIDADES.</span>
+                </h2>
+                <p class="text-gray-400 text-sm mt-3">
+                    "Marcas próprias e legalizadas, buscando garantir uma melhor entrega aos clientes."
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                
+                <!-- Card Marca 1 -->
+                <div class="glass-card rounded-3xl p-8 border border-gray-800 hover:border-brand-yellow transition-all text-center space-y-4 flex flex-col items-center">
+                    <div class="w-16 h-16 bg-brand-yellow/10 border border-brand-yellow/30 rounded-2xl flex items-center justify-center text-brand-yellow mx-auto text-2xl">
+                        <i class="fa-solid fa-bottle-water"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold uppercase text-white">Marca de Garrafas Premium</h3>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Linha exclusiva de garrafas térmicas e acessórios corporativos de altíssimo acabamento, agregando estilo e utilidade.
+                    </p>
+                    <span class="inline-block text-[10px] font-bold text-brand-yellow uppercase tracking-widest bg-brand-yellow/10 px-4 py-1.5 rounded-full">
+                        PRODUTO LEGALIZADO & REGISTRADO
+                    </span>
+                </div>
+
+                <!-- Card Marca 2 -->
+                <div class="glass-card rounded-3xl p-8 border border-gray-800 hover:border-brand-yellow transition-all text-center space-y-4 flex flex-col items-center">
+                    <div class="w-16 h-16 bg-brand-yellow/10 border border-brand-yellow/30 rounded-2xl flex items-center justify-center text-brand-yellow mx-auto text-2xl">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold uppercase text-white">Carregadores, Películas & Acessórios</h3>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Soluções de carregamento ultrarrápido, proteção de tela avançada e acessórios homologados com garantia de fábrica.
+                    </p>
+                    <span class="inline-block text-[10px] font-bold text-brand-yellow uppercase tracking-widest bg-brand-yellow/10 px-4 py-1.5 rounded-full">
+                        QUALIDADE CERTIFICADA
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="diferenciais" class="py-24 bg-brand-yellow text-black border-t border-black/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Por Que Escolher</span>
+                <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight mt-2 text-black">
+                    NOSSOS <span class="text-brand-green">DIFERENCIAIS</span>
+                </h2>
+                <p class="text-gray-900 font-medium text-sm mt-3">Os 12 pilares que sustentam nossa liderança operacional e comercial.</p>
+            </div>
+
+            <!-- Grid 12 items -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-headset text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Atendimento Especializado</h4>
+                </div>
+
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-gem text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Produtos Selecionados</h4>
+                </div>
+
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-shield-halved text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Garantias Garantidas</h4>
+                </div>
+
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-sliders text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Personalização</h4>
+                </div>
+
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-boxes-stacked text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Estoque Imediato</h4>
+                </div>
+
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-calendar-week text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Novidades Semanais</h4>
+                </div>
+
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-shop text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Lojas Padronizadas</h4>
+                </div>
+
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-laptop-mobile text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Atendimento Físico & Digital</h4>
+                </div>
+
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-building-flag text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Lojas Próprias</h4>
+                </div>
+
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-user-gear text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Gestão de Pessoas</h4>
+                </div>
+
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-diagram-project text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Operações Multicanais</h4>
+                </div>
+
+                <div class="glass-card-yellow border border-black/10 p-5 rounded-2xl hover:border-brand-green transition-all flex flex-col items-center text-center justify-center">
+                    <i class="fa-solid fa-copyright text-brand-green text-2xl mb-3"></i>
+                    <h4 class="text-xs font-extrabold text-black uppercase tracking-wider">Marcas Próprias</h4>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-24 bg-black text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-yellow">Jornada Interativa</span>
+                <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight mt-2 text-white">
+                    A EXPERIÊNCIA <span class="text-brand-yellow">FABRÍCIO CAPAS</span>
+                </h2>
+                <p class="text-gray-400 text-sm mt-3">Uma jornada pensada em detalhes desde o primeiro ponto de contato.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                
+                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center space-y-3 hover:border-brand-yellow transition-all">
+                    <div class="w-10 h-10 rounded-full bg-brand-yellow text-black font-extrabold text-sm flex items-center justify-center mx-auto">1</div>
+                    <h4 class="text-xs font-extrabold uppercase text-white">Cliente Entra</h4>
+                    <p class="text-[10px] text-gray-400">Recepção em ambiente moderno e acolhedor.</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center space-y-3 hover:border-brand-yellow transition-all">
+                    <div class="w-10 h-10 rounded-full bg-brand-yellow text-black font-extrabold text-sm flex items-center justify-center mx-auto">2</div>
+                    <h4 class="text-xs font-extrabold uppercase text-white">Conhece</h4>
+                    <p class="text-[10px] text-gray-400">Apresentação do mix variado de produtos.</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center space-y-3 hover:border-brand-yellow transition-all">
+                    <div class="w-10 h-10 rounded-full bg-brand-yellow text-black font-extrabold text-sm flex items-center justify-center mx-auto">3</div>
+                    <h4 class="text-xs font-extrabold uppercase text-white">Recebe Atendimento</h4>
+                    <p class="text-[10px] text-gray-400">Consultoria técnica especializada de nossa equipe.</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center space-y-3 hover:border-brand-yellow transition-all">
+                    <div class="w-10 h-10 rounded-full bg-brand-yellow text-black font-extrabold text-sm flex items-center justify-center mx-auto">4</div>
+                    <h4 class="text-xs font-extrabold uppercase text-white">Experimenta</h4>
+                    <p class="text-[10px] text-gray-400">Teste do produto na hora com auxílio profissional.</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center space-y-3 hover:border-brand-yellow transition-all">
+                    <div class="w-10 h-10 rounded-full bg-brand-yellow text-black font-extrabold text-sm flex items-center justify-center mx-auto">5</div>
+                    <h4 class="text-xs font-extrabold uppercase text-white">Compra</h4>
+                    <p class="text-[10px] text-gray-400">Processamento rápido e formas facilitadas.</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl text-center flex flex-col items-center space-y-3 hover:border-brand-yellow transition-all">
+                    <div class="w-10 h-10 rounded-full bg-brand-yellow text-black font-extrabold text-sm flex items-center justify-center mx-auto">6</div>
+                    <h4 class="text-xs font-extrabold uppercase text-white">Pós-Venda</h4>
+                    <p class="text-[10px] text-gray-400">Suporte contínuo, garantias e fidelização.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-24 bg-brand-yellow text-black border-t border-black/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6 text-center lg:text-left flex flex-col items-center lg:items-start">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Capital Humano</span>
+                    <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight text-black">
+                        PESSOAS SÃO O NOSSO <br>
+                        <span class="text-brand-green">MAIOR ATIVO.</span>
+                    </h2>
+                    <p class="text-gray-900 font-medium text-sm leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        "Investimos em treinamento, desenvolvimento e relacionamento." Entendemos que uma empresa só cresce de forma sólida quando suas pessoas evoluem juntas.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 w-full">
+                        <div class="p-5 rounded-2xl bg-white/80 border border-black/10 space-y-1 flex flex-col items-center text-center sm:items-start sm:text-left">
+                            <i class="fa-solid fa-graduation-cap text-brand-green text-xl mb-1"></i>
+                            <h4 class="text-xs font-extrabold text-black uppercase">Treinamento Constante</h4>
+                            <p class="text-[11px] text-gray-800 font-medium">Capacitação técnica e comportamental periódica.</p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-white/80 border border-black/10 space-y-1 flex flex-col items-center text-center sm:items-start sm:text-left">
+                            <i class="fa-solid fa-arrow-up-right-from-square text-brand-green text-xl mb-1"></i>
+                            <h4 class="text-xs font-extrabold text-black uppercase">Desenvolvimento Pessoal</h4>
+                            <p class="text-[11px] text-gray-800 font-medium">Incentivo ao crescimento individual na carreira.</p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-white/80 border border-black/10 space-y-1 flex flex-col items-center text-center sm:items-start sm:text-left">
+                            <i class="fa-solid fa-people-group text-brand-green text-xl mb-1"></i>
+                            <h4 class="text-xs font-extrabold text-black uppercase">Foco em Pessoas</h4>
+                            <p class="text-[11px] text-gray-800 font-medium">Ambiente de trabalho integrativo e respeitoso.</p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-white/80 border border-black/10 space-y-1 flex flex-col items-center text-center sm:items-start sm:text-left">
+                            <i class="fa-solid fa-comments text-brand-green text-xl mb-1"></i>
+                            <h4 class="text-xs font-extrabold text-black uppercase">Relacionamento com o Cliente</h4>
+                            <p class="text-[11px] text-gray-800 font-medium">Conexão verdadeira baseada em simpatia e ética.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6">
+                    <div class="glass-card-yellow p-8 rounded-3xl border border-black/10 space-y-6 text-center lg:text-left flex flex-col items-center lg:items-start">
+                        <div class="flex flex-col sm:flex-row items-center text-center sm:text-left gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-green/10 flex items-center justify-center text-brand-green text-xl font-bold shrink-0">
+                                <i class="fa-solid fa-quote-left"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-base font-extrabold text-black uppercase">Cultura de Crescimento</h3>
+                                <p class="text-xs text-gray-700 font-medium">Engajamento e pertencimento em todos os níveis.</p>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-gray-900 font-bold italic leading-relaxed">
+                            "Com uma equipe de colaboradores engajada e em constante crescimento, nosso time é preparado para encarar grandes desafios e sustentar nosso plano de expansão nacional."
+                        </p>
+
+                        <div class="pt-4 border-t border-black/10 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-800 font-bold w-full gap-2 text-center sm:text-left">
+                            <span class="uppercase font-black text-brand-green">+80 Colaboradores Diretos</span>
+                            <span>Ceará & Piauí</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="futuro" class="py-24 bg-black text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-yellow">Visão de Expansão</span>
+                <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight mt-2 text-white">
+                    O PRÓXIMO CAPÍTULO <br><span class="text-brand-yellow">JÁ COMEÇOU.</span>
+                </h2>
+                <p class="text-gray-400 text-sm mt-3">A visão estratégica que nos guia para o futuro dos negócios.</p>
+            </div>
+
+            <!-- Future Pillars Roadmap -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                
+                <div class="glass-card p-6 rounded-3xl text-center flex flex-col items-center space-y-4 hover:border-brand-yellow transition-all">
+                    <div class="w-12 h-12 bg-brand-yellow/10 rounded-2xl flex items-center justify-center text-brand-yellow mx-auto text-xl">
+                        <i class="fa-solid fa-store"></i>
+                    </div>
+                    <h3 class="text-sm font-extrabold text-white uppercase">Novas Unidades</h3>
+                    <p class="text-xs text-gray-400">Abertura estratégica de novas lojas em pontos de alto fluxo.</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-3xl text-center flex flex-col items-center space-y-4 hover:border-brand-yellow transition-all">
+                    <div class="w-12 h-12 bg-brand-yellow/10 rounded-2xl flex items-center justify-center text-brand-yellow mx-auto text-xl">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3 class="text-sm font-extrabold text-white uppercase">Fortalecimento Digital</h3>
+                    <p class="text-xs text-gray-400">Integração omnichannel para atendimento contínuo.</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-3xl text-center flex flex-col items-center space-y-4 hover:border-brand-yellow transition-all">
+                    <div class="w-12 h-12 bg-brand-yellow/10 rounded-2xl flex items-center justify-center text-brand-yellow mx-auto text-xl">
+                        <i class="fa-solid fa-cubes"></i>
+                    </div>
+                    <h3 class="text-sm font-extrabold text-white uppercase">Novos Segmentos</h3>
+                    <p class="text-xs text-gray-400">Diversificação do mix tecnológico de produtos.</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-3xl text-center flex flex-col items-center space-y-4 hover:border-brand-yellow transition-all">
+                    <div class="w-12 h-12 bg-brand-yellow/10 rounded-2xl flex items-center justify-center text-brand-yellow mx-auto text-xl">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-sm font-extrabold text-white uppercase">Expansão Comercial</h3>
+                    <p class="text-xs text-gray-400">Ampliação das redes de atacado e parcerias regionais.</p>
+                </div>
+
+                <div class="glass-card p-6 rounded-3xl text-center flex flex-col items-center space-y-4 hover:border-brand-yellow transition-all">
+                    <div class="w-12 h-12 bg-brand-yellow/10 rounded-2xl flex items-center justify-center text-brand-yellow mx-auto text-xl">
+                        <i class="fa-solid fa-tags"></i>
+                    </div>
+                    <h3 class="text-sm font-extrabold text-white uppercase">Novas Marcas</h3>
+                    <p class="text-xs text-gray-400">Desenvolvimento continuo de marcas próprias inovadoras.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contato" class="py-20 bg-brand-yellow text-black border-t border-black/10 relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8 flex flex-col items-center">
+            <span class="inline-block text-xs font-black uppercase tracking-widest bg-brand-green text-white px-4 py-1.5 rounded-full shadow-md">
+                Relacionamentos De Confiança
+            </span>
+
+            <h2 class="text-3xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight leading-none text-black text-center">
+                MAIS DO QUE VENDER PRODUTOS, CONSTRUÍMOS RELAÇÕES DE CONFIANÇA.
+            </h2>
+
+            <p class="text-lg sm:text-xl font-bold max-w-2xl mx-auto text-gray-900 text-center">
+                Entregamos tecnologia para transformar o dia a dia.
+            </p>
+
+            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
+                <a href="#contato-footer" class="w-full sm:w-auto bg-brand-green hover:bg-brand-greenHover text-white font-extrabold text-xs uppercase tracking-widest px-8 py-4 rounded-xl transition-all shadow-xl hover:scale-105 flex items-center justify-center gap-2">
+                    <span>Fale com a Fabrício Capas</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#hero" class="w-full sm:w-auto bg-transparent border-2 border-black hover:bg-black/10 text-black font-extrabold text-xs uppercase tracking-widest px-8 py-4 rounded-xl transition-all text-center">
+                    Conheça Nossa Empresa
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato-footer" class="bg-black text-gray-400 pt-16 pb-12 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-gray-900 text-center md:text-left">
+                
+                <!-- Brand info -->
+                <div class="md:col-span-6 space-y-4 flex flex-col items-center md:items-start">
+                    <a href="#hero" class="inline-block">
+                        <img src="https://i.ibb.co/JFRGyT4B/logo-2.webp" alt="Fabrício Capas & Acessórios" class="h-10 sm:h-12 w-auto object-contain" />
+                    </a>
+                    <p class="text-xs text-gray-400 max-w-md leading-relaxed text-center md:text-left">
+                        Mais do que vender produtos, construímos relações de confiança e entregamos tecnologia para transformar o dia a dia.
+                    </p>
+                </div>
+
+                <!-- Navigation Quick links -->
+                <div class="md:col-span-3 space-y-3 flex flex-col items-center md:items-start">
+                    <h4 class="text-xs font-extrabold text-white uppercase tracking-wider">Navegação</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#hero" class="hover:text-brand-yellow transition-colors">Início</a></li>
+                        <li><a href="#historia" class="hover:text-brand-yellow transition-colors">História</a></li>
+                        <li><a href="#essencia" class="hover:text-brand-yellow transition-colors">Essência</a></li>
+                        <li><a href="#numeros" class="hover:text-brand-yellow transition-colors">Números</a></li>
+                        <li><a href="#estrutura" class="hover:text-brand-yellow transition-colors">Estrutura</a></li>
+                        <li><a href="#lojas" class="hover:text-brand-yellow transition-colors">Nossas Lojas</a></li>
+                    </ul>
+                </div>
+
+                <!-- Regions -->
+                <div class="md:col-span-3 space-y-3 flex flex-col items-center md:items-start">
+                    <h4 class="text-xs font-extrabold text-white uppercase tracking-wider">Presença Regional</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li>Sobral - CE</li>
+                        <li>Fortaleza - CE</li>
+                        <li>Frecheirinha - CE</li>
+                        <li>Teresina - PI</li>
+                        <li class="text-brand-yellow font-bold pt-2">+ Planos de Expansão Nacional</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-gray-500 gap-4 text-center sm:text-left">
+                <p>&copy; 2017 - 2026 Fabrício Capas & Acessórios. Todos os direitos reservados.</p>
+                <p class="font-mono">Uma Empresa Construída Para Crescer.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button id="back-to-top" aria-label="Voltar ao topo" class="fixed bottom-6 right-6 z-50 bg-brand-green hover:bg-brand-greenHover text-white w-12 h-12 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 opacity-0 pointer-events-none translate-y-4 hover:scale-110 border border-white/20 group">
+        <i class="fa-solid fa-arrow-up text-base group-hover:-translate-y-0.5 transition-transform"></i>
+    </button>
+
+    <script>
+        // Sticky Glass Header & Menu Toggle
+        const header = document.getElementById('main-header');
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                header.classList.add('glass-nav');
+            } else {
+                header.classList.remove('glass-nav');
+            }
+        });
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Auto Close Mobile Menu on Click Link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Animated Stats Counter on Scroll
+        const counters = document.querySelectorAll('.counter');
+        let animated = false;
+
+        function runCounters() {
+            const numbersSection = document.getElementById('numeros');
+            if (!numbersSection) return;
+
+            const rect = numbersSection.getBoundingClientRect();
+            if (rect.top <= window.innerHeight * 0.8 && !animated) {
+                animated = true;
+                counters.forEach(counter => {
+                    const target = +counter.getAttribute('data-target');
+                    const duration = 2000;
+                    const stepTime = 20;
+                    const steps = duration / stepTime;
+                    const increment = target / steps;
+                    let current = 0;
+
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            counter.innerText = target.toLocaleString('pt-BR');
+                            clearInterval(timer);
+                        } else {
+                            counter.innerText = Math.floor(current).toLocaleString('pt-BR');
+                        }
+                    }, stepTime);
+                });
+            }
+        }
+
+        window.addEventListener('scroll', runCounters);
+        runCounters(); // Check initial load
+
+        // Lógica do Botão Voltar ao Topo
+        const backToTopBtn = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+                backToTopBtn.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+            } else {
+                backToTopBtn.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                backToTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+
+</body>
+</html>
